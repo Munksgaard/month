@@ -11,6 +11,7 @@ defmodule Month.MixProject do
       name: "Month",
       description: "Library focused on working with months, rathen than full dates or dates with time.",
       deps: [
+        {:stream_data, "~> 0.6.0", only: :test},
         {:ex_doc, "~> 0.18", only: :dev, runtime: false}
       ],
       package: [
